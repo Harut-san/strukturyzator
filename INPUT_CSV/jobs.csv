@@ -1,0 +1,61 @@
+Job Title,Seniority Level,Department,Employment Type,Experience Required, salary, currency, skills, remote/on-site
+
+Junior Software Engineer, junior, eng, full time, 0-2 yrs, 55000, USD, git|java|debugging, remote
+software engineer , Mid-level , Engineering , Full-Time , 2 to 5 years, 78000, USD, python|api dev|sql, on-site
+Sr Software engineer,senior,Engineering,FT,5+ yrs, 105000,USD,system design|java|microservices, remote
+Engineering manager, manager, Eng Dept, full-time, around 7 years,120000,USD,leadership|agile|architecture,on-site
+Technical Lead,Lead,engineering,Full time,6 yrs+,110000,USD,code review|design patterns|mentoring,remote
+Principal Engineer, principal, Tech, FT, 8 plus years,140000,USD,distributed systems|architecture|scalability,remote
+Chief Technology Officer, executive, leadership, permanent, 12+ years exp,220000,USD,strategy|leadership|scaling tech,on-site
+IT Support Analyst, entry level, IT, full-time, 0-1 year,42000,USD,troubleshooting|windows|tickets,on-site
+Marketing Specialist, Mid-Level, Marketing dept, Full-Time, 2-4 yrs,60000,USD,seo|campaigns|analytics,remote
+Sales Executive, junior, sales, full time, 1-3 years,50000,USD,crm|negotiation|lead gen,on-site
+
+Frontend Developer,junior,Engineering,full time,1 year+,62000,USD,html|css|js,remote
+Front End developer,Mid level,eng,FT,2-4 yrs,75000,USD,react|css|ui,on-site
+Senior Frontend dev, senior, product engineering, full-time, 5yrs,98000,USD,react|performance|typescript,remote
+backend developer,Junior,Engineering Team, permanent,1-2 years,64000,USD,node|apis|sql,on-site
+Back-end Engineer, mid-level, engineering, full-time, 3 yrs,82000,USD,go|microservices|docker,remote
+Senior Backend Developer , Senior , Tech Dept , FT , 5-7 years,108000,USD,java|spring|scaling,on-site
+full stack developer,mid,engineering,full time,3 to 5 yrs,88000,USD,node|react|postgres,remote
+Fullstack engineer, senior, eng, FT, maybe 6+ years,112000,USD,typescript|aws|api design,remote
+
+qa tester, entry-level, QA, fulltime, no exp okay,39000,USD,manual testing|bug reports,on-site
+QA Engineer, junior, quality assurance, full-time, 1-2 yrs,48000,USD,test cases|jira|automation basics,remote
+QA Automation engineer,Mid-Level,QA team,FT,3-5 years,72000,USD,selenium|python|ci,on-site
+Senior QA Analyst,senior,testing,full time,5 years or more,88000,USD,test strategy|automation|qa leadership,remote
+test architect, principal, quality, full-time, 8yrs+,115000,USD,framework design|automation strategy,remote
+
+Data Analyst, junior, data, full-time, 0-2 years,56000,USD,sql|excel|dashboards,remote
+data analyst, mid-level, BI / data, FT, 2+ yrs,70000,USD,sql|powerbi|reporting,on-site
+Sr. Data Analyst, Senior, analytics, full time, 5 yrs,92000,USD,analytics|sql|data storytelling,remote
+Data engineer,mid-level,data engineering,permanent,3-5 yrs,98000,USD,etl|spark|pipelines,remote
+Senior Data Engineer, senior, Data Team, FT, 6 plus years,120000,USD,spark|aws|data lakes,on-site
+Machine Learning Engineer, mid-level, AI, full time, 3-5 yrs,115000,USD,python|ml models|pytorch,remote
+ML Engineer Sr,senior,ai/ml,FT,5+ yrs,140000,USD,deep learning|mlops|python,remote
+AI Research Scientist, principal, R&D, full-time, 8 or more yrs,165000,USD,research|ml theory|papers,on-site
+
+Product Manager,mid-level,Product,full time,3-5 years,95000,USD,roadmaps|stakeholders|agile,remote
+product mgr, Senior, product team, FT, 5+ yrs,120000,USD,strategy|analytics|product lifecycle,on-site
+Director Product, director, product org, permanent, 8 yrs +,150000,USD,portfolio|leadership|vision,remote
+Chief Product Officer, executive, leadership, FT, 10+ years,210000,USD,product strategy|exec leadership,on-site
+
+UX Designer,junior,design,full time,0-2 yrs,54000,USD,wireframes|figma|research,remote
+UI designer, mid-level, Design Team, full-time, 2 to 4 years,67000,USD,ui kits|figma|prototyping,on-site
+Senior UX Designer,senior,product design,FT,5+yrs,98000,USD,ux strategy|research|usability,remote
+Product Designer , mid level , design , permanent , 3-5 yrs,75000,USD,ux|ui|prototypes,remote
+Design Director,director,creative/design,full time,8 years min,135000,USD,design leadership|brand,on-site
+
+Marketing Assistant,entry level,marketing,FT,0-1 yr,38000,USD,social media|content,on-site
+marketing specialist, mid, marketing, full-time, 2 years+,60000,USD,seo|analytics|campaigns,remote
+Digital marketing manager,manager,growth marketing,FT,5 yrs,90000,USD,paid ads|growth|analytics,remote
+SEO Specialist,mid-level,marketing team,full time,2-4 years,65000,USD,seo|keywords|content,on-site
+Content Marketing Manager, senior, content, fulltime, 5+ years,85000,USD,content strategy|copywriting,remote
+Chief Marketing Officer, executive, exec team, permanent, 10+ yrs,180000,USD,brand strategy|growth,on-site
+
+Sales rep,junior,sales,full time,1 yr exp,45000,USD,sales calls|crm,on-site
+Sales Executive , Jr , Sales Dept , FT , 1-3 yrs,52000,USD,lead gen|crm,on-site
+Account Manager,mid-level,Sales,full-time,3-5 years,76000,USD,accounts|client mgmt,remote
+Sr Account Manager, senior, client sales, FT, 6 yrs,92000,USD,enterprise sales|relationships,on-site
+Sales Director,director,sales leadership,full time,8+ yrs,150000,USD,sales strategy|leadership,on-site
+Chief Revenue Officer,exec,leadership,permanent,10 yrs plus,230000,USD,revenue growth|exec leadership,remote

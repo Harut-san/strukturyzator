@@ -1,0 +1,1 @@
+"""CLI job structurizer package."""

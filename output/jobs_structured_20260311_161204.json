@@ -1,0 +1,31 @@
+{
+  "source": "url",
+  "model": "gpt-4.1-mini",
+  "total": 1,
+  "success_count": 1,
+  "fallback_count": 0,
+  "items": [
+    {
+      "title": "Forbidden",
+      "seniority_level": null,
+      "normalized_title": "Forbidden",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_currency": null,
+      "salary_period": null,
+      "city": null,
+      "country": null,
+      "remote_mode": "unknown",
+      "is_management": false,
+      "is_research": false,
+      "is_consulting": false,
+      "is_operations": false,
+      "is_contractor": false,
+      "skills": [],
+      "skill_categories": [],
+      "source": "url",
+      "source_url": "https://www.jobs.pl/oferty",
+      "error": null
+    }
+  ]
+}

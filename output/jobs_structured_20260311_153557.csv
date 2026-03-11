@@ -1,0 +1,7 @@
+Title,skills,skill_categories,seniority,salary min,salary max salary,currency,salary period,city,country,remote_mode,is_management,is_research,is_consulting,is_operations,is_contractor,source,source_url,error
+it.pracuj.pl,,,,,,,,,,unknown,False,False,False,False,False,url,https://it.pracuj.pl/praca?its=testing,
+Security Verification Specialist,,,,,,,,,,unknown,False,False,False,False,False,url,https://it.pracuj.pl/praca?its=testing,
+Verification successful. Waiting for it.pracuj.pl to respond,,,,,,,,,,unknown,False,False,False,False,False,url,https://it.pracuj.pl/praca?its=testing,"1 validation error for LLMJobExtraction
+normalized_title
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/string_type"
